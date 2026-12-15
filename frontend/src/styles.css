@@ -656,9 +656,10 @@ dialog.sheet-dialog { margin: 12px 12px auto auto; width: 480px; max-height: cal
 .target-fields { min-width: 0; }
 form label.inline-check { display: flex; align-items: start; gap: 7px; font-size: 13px; font-weight: 400; margin: 0 0 10px; }
 .inline-check input { flex: 0 0 auto; margin: 2px 0 0; }
+label:has(> .select-swatch) { align-self: start; }
 .select-swatch { position: relative; display: block; }
 .select-swatch i { position: absolute; top: 50%; left: 11px; transform: translateY(-50%); width: 18px; height: 18px; border-radius: 50%; pointer-events: none; }
-.select-swatch select { width: 100%; padding-left: 36px; }
+.select-swatch select { display: block; width: 100%; padding-left: 36px; }
 .allocation-choice { border: 0; padding: 0; margin: 12px 0 0; min-inline-size: 0; }
 .allocation-choice legend { padding: 0; margin-bottom: 7px; font-weight: 550; }
 .allocation-choice label { display: grid !important; align-items: center; grid-template-columns: auto 1fr auto; padding: 10px; margin: 0 !important; border: 1px solid var(--line); border-radius: 11px; }
